@@ -1,0 +1,95 @@
+.main{
+    height: 90px;
+    width: 800px;
+    border: 1px solid black;
+    background-color: brown;
+    text-align: center;
+    margin-top: -10px;
+}
+.haed{
+    margin-top: -20px;
+}
+.middle{
+    height: 190px;
+    width: 266.6px;
+    border: 1px solid black;
+    background-color: aquamarine;
+    text-align: center;
+}
+.in{
+    margin-top: -20px;
+}
+.hh{
+    height: 190px;
+    width: 266.6px;
+    border:  1px solid black;
+    background-color: darkolivegreen;
+    margin-left: 267px;
+    margin-top: -100.9px;
+}
+.rr{
+    margin-right: -520px;
+    margin-top: -150.9px;
+    text-align: center;
+    
+}
+.midd{
+    height: 190px;
+    width: 266.6px;
+    border: 1px solid black;
+    margin-left: 535px;
+    margin-top: -102px;
+    background-color: aquamarine;
+}
+.foot{
+    height: 120px;
+    width: 800px;
+    border: 1px solid black;
+    background-color: purple;
+}
+.inner{
+    height: 90px;
+    width: 190px;
+    border: 1px solid black;
+    background-color: aqua;
+    margin-top: 13px;
+    margin-left: 5px;
+    text-align: center;
+}
+.oo{
+    margin-top: -20px;
+}
+.uu{
+    height: 90px;
+    width: 190px;
+    border: 1px solid black;
+    margin-left: 205px;
+    margin-top: -108px;
+    background-color: aqua;
+}
+.ff{
+    margin-top: -20px;
+}
+.bb{
+    height: 90px;
+    width: 190px;
+    border: 1px solid black;
+margin-left: 405px;
+margin-top: -92px;
+ background-color: aqua;
+    
+}
+.kk{
+    margin-top: -20px;
+}
+.ll{
+    height: 90px;
+    width: 190px;
+    border: 1px solid black;
+    margin-left: 604px;
+    background-color: aqua;
+    margin-top: -92px;
+}
+.qq{
+    margin-top: -20px;
+}
